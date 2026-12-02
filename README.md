@@ -1,65 +1,90 @@
-# 👋 Olá, eu sou Fernando Martins!
-
 <div align="center">
 
-### 💻 Estudante de Sistemas de Informação | 🚀 Desenvolvedor em formação
+# `> Fernando Martins`
+
+### `Sistemas de Informação` · `Desenvolvimento de Software`
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=%24+whoami;Estudante+de+Sistemas+de+Informacao;%24+echo+%22building+the+future%22;Aprendendo%2C+codando+e+evoluindo." alt="Terminal introduction" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-tacco5-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/tacco5)
+[![Email](https://img.shields.io/badge/Email-Contato-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:martins.t@estudante.ifmt.edu.br)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## `01 // about_me`
 
-🎓 Estudante de **Sistemas de Informação**.
+```bash
+$ whoami
+Fernando Martins
 
-💡 Gosto de tecnologia, programação e desenvolvimento de software.
+$ education
+Sistemas de Informação
 
-📚 Atualmente estudando:
+$ focus
+Desenvolvimento de Software
 
-- Java ☕
-- HTML5
-- CSS3
-- JavaScript
-- Banco de Dados SQL
+$ mission
+Transformar ideias em soluções através da tecnologia.
+```
 
-🎯 Meu objetivo é evoluir constantemente como desenvolvedor e construir projetos que resolvam problemas reais.
+Sou estudante de **Sistemas de Informação**, interessado em programação, desenvolvimento web e construção de sistemas. Estou sempre buscando aprender novas ferramentas, praticar meus conhecimentos e transformar estudos em projetos.
 
----
+## `02 // tech_stack`
 
-## 🚀 Tecnologias
+**Linguagens & desenvolvimento**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,nodejs,express&theme=dark" alt="Tecnologias de desenvolvimento" />
+</p>
+
+**Banco de dados & ferramentas**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode&theme=dark" alt="Banco de dados e ferramentas" />
+</p>
+
+## `03 // currently_learning`
+
+```text
+[ in progress ]
+├── Desenvolvimento Web
+├── JavaScript e Node.js
+├── APIs REST
+├── Python e Java
+└── Banco de Dados SQL
+```
+
+## `04 // projects`
+
+Gosto de aprender construindo. Aqui você encontra projetos acadêmicos e pessoais desenvolvidos durante minha jornada em tecnologia.
+
+➡️ Explore meus repositórios: [github.com/tacco5](https://github.com/tacco5)
+
+## `05 // github_stats`
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,java,mysql,vscode" />
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tacco5&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tacco5&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
 
----
+## `06 // contact`
 
+```bash
+$ contact --email
+martins.t@estudante.ifmt.edu.br
+```
 
-
-## 🌱 Atualmente
-
-- 📖 Aprendendo JavaScript e Desenvolvimento Web
-- 🖥️ Criando projetos para aprimorar minhas habilidades
-- 🚀 Buscando oportunidades para crescer na área de tecnologia
-
----
-
-## 📫 Contato
-
-
-<a href="mailto:martins.t@estudante.ifmt.edu.br">
-<img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
+[![E-mail](https://img.shields.io/badge/Enviar_email-0D1117?style=flat-square&logo=gmail&logoColor=38BDF8)](mailto:martins.t@estudante.ifmt.edu.br)
+[![GitHub](https://img.shields.io/badge/Meu_GitHub-0D1117?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/tacco5)
 
 ---
 
 <div align="center">
 
-### ⭐ "A tecnologia transforma ideias em soluções."
+`> BUILD. LEARN. DEBUG. REPEAT.`
 
-<img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&color=blue&style=for-the-badge"/>
+<sub>Always curious. Always learning.</sub>
 
 </div>
